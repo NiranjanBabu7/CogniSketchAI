@@ -1,0 +1,1 @@
+Machine learning is a subset of artificial intelligence that provides systems the ability to automatically learn and improve from experience without being explicitly programmed. Neural networks are one of the most popular methods for deep learning tasks. Supervised learning, unsupervised learning, and reinforcement learning are common approaches in this field.

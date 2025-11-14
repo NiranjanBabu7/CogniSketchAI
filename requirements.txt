@@ -1,0 +1,5 @@
+streamlit
+networkx
+matplotlib
+nltk
+openai   # optional if using GPT
